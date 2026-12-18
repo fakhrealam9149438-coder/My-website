@@ -1,0 +1,6 @@
+{
+  "name": "CreatorBot Studio",
+  "description": "AI YouTube Creator & Voice Assistant studio with animated talking companion, viral metadata & script generator, browser motion video maker, thumbnail designer, and content hub.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
